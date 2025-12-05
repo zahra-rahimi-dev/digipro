@@ -1,0 +1,13 @@
+@font-face{
+    font-family: yekan;
+    src: url('../public/fonts/IRANYekanWeb-Bold.eot');
+    src: url('../public/fonts/IRANYekanWeb-Bold.ttf');
+    src: url('../public/fonts/IRANYekanWeb-Bold.woff');
+    src: url('../public/fonts/IRANYekanWeb-Bold.woff2');
+}
+*{
+        margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+font-family: yekan;
+}
