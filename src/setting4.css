@@ -11,3 +11,11 @@
     box-sizing: border-box;
 font-family: yekan;
 }
+:root{
+    --color-icon:#a1a3a8;
+    --color-place-holder:#81858b;
+    --color-bg:#f0f0f1;
+    --border-color:#e0e0e2;
+    --color-text:#0c0c0c;
+    --color-svg:#424750;
+}
