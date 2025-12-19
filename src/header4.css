@@ -106,12 +106,17 @@ background-color: rosybrown;
 }
 }
 .bottom{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    padding: 0px  16px;
+    /* background-color: gold; */
     .menu{
-        background-color: aqua;
+        /* background-color: aqua; */
         .nav{
-            background-color: gold;
+            /* background-color: gold; */
             .items{
-                background-color: yellowgreen;
+                /* background-color: yellowgreen; */
                 display: flex;
                 flex-flow: row wrap; 
                 justify-content: flex-start;
@@ -124,8 +129,8 @@ background-color: rosybrown;
                     flex-flow: row wrap;
                     align-items: center;
                     gap: 2px;
-                    font-size: 12px;
-                    font-weight: bold;
+                    font-size: 14px;
+                    font-weight: 400;
                     cursor: pointer;
                     /* position: relative; */
                     .subMenu{
@@ -188,6 +193,25 @@ background-color: rosybrown;
         
         
     }
+    .location{
+        padding: 5px;
+       background-color:var(--color-btn);
+       color:var(--btn-text);
+       border-radius: 999px;
+       -webkit-border-radius: 999px;
+       -moz-border-radius: 999px;
+       -ms-border-radius: 999px;
+       -o-border-radius: 999px;
+       font-size: 14px;
+       cursor: pointer;
+       & label{
+               display: flex;
+       align-items: center;
+       gap: 8px;
+
+       }
+}
+
 }
 
     }
